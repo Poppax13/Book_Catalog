@@ -1,6 +1,6 @@
 # Book Catalog
 
-This is an Android project for a Book Catalog application.
+This is an Android mobile application for managing a book catalog.
 
 ## Description
 This application allows users to manage a catalog of books. It includes features for viewing and organizing book information.
