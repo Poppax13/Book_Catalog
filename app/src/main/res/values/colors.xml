@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Premium Library Theme Colors -->
+    <color name="book_brown">#3E2723</color> <!-- Deep Brown -->
+    <color name="book_dark_brown">#1B0000</color> <!-- Very Dark Brown for text -->
+    <color name="book_cream">#FAF9F6</color> <!-- Off-white / Alabaster Background -->
+    <color name="book_light_brown">#8D6E63</color> <!-- Secondary Brown -->
+    <color name="book_gold">#D4AF37</color> <!-- Metallic Gold -->
+    <color name="book_red">#B71C1C</color> <!-- Deep Red -->
+    <color name="book_navy">#1A237E</color>
+    <color name="book_card_background">#FFFFFF</color> <!-- White for cards -->
+    <color name="book_shadow">#1A000000</color> <!-- Softer shadow -->
+    <color name="book_text_primary">#212121</color> <!-- Dark Gray for primary text -->
+    <color name="book_text_secondary">#757575</color> <!-- Medium Gray for secondary text -->
+</resources>

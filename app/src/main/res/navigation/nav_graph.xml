@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/LoginFragment">
+
+    <fragment
+        android:id="@+id/LoginFragment"
+        android:name="isim.ia2td3.tp3_2.LoginFragment"
+        android:label="@string/login_title"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_LoginFragment_to_CatalogFragment"
+            app:destination="@id/CatalogFragment"
+            app:popUpTo="@id/LoginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/CatalogFragment"
+        android:name="isim.ia2td3.tp3_2.CatalogFragment"
+        android:label="@string/catalog_title"
+        tools:layout="@layout/fragment_catalog">
+        <action
+            android:id="@+id/action_CatalogFragment_to_BookDetailsFragment"
+            app:destination="@id/BookDetailsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/BookDetailsFragment"
+        android:name="isim.ia2td3.tp3_2.BookDetailsFragment"
+        android:label="Book Details"
+        tools:layout="@layout/fragment_book_details">
+        <argument
+            android:name="book"
+            app:argType="isim.ia2td3.tp3_2.Book" />
+    </fragment>
+</navigation>
